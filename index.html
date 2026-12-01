@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portafolio: Redes Informáticas III | Delis González</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f2f8fb;--sf:#ffffff;--ink:#0b2a3d;--mut:#4a6376;--ln:#d3e2eb;--c1:#1456a8;--c2:#0a7c80;--c3:#5b49b8;--c4:#1b7f4b;--c5:#b45309;--x:#1456a8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 "Nunito Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+body::before{content:"";display:block;height:6px;background:linear-gradient(90deg,var(--c1),var(--c2),var(--c4),var(--c3),var(--c5))}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+h1,h2,h3,h4,nav{font-family:Sora,"Nunito Sans",system-ui,sans-serif}
+nav{padding:18px 0;display:flex;gap:8px 10px;flex-wrap:wrap;justify-content:center;font-size:.9rem;font-weight:600}
+nav a{color:var(--c1);text-decoration:none;padding:6px 14px;border-radius:999px;border:1px solid var(--ln);background:var(--sf)}
+nav a:hover{border-color:var(--c2);color:var(--c2)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--c1);outline-offset:3px}
+.hero{text-align:center;padding:40px 16px 34px;border:1px solid var(--ln);border-radius:16px;background:var(--sf) repeating-radial-gradient(circle at 50% 108%,transparent 0 52px,rgba(10,124,128,.09) 52px 54px)}
+.hero-ic{width:64px;height:64px;color:var(--c2)}
+.kick{margin:6px 0 0;color:var(--c2);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.85rem}
+h1{font-size:clamp(2.1rem,7vw,3.8rem);line-height:1.12;margin:6px 0 8px;color:var(--c1);font-weight:700;letter-spacing:-.02em}
+.sub{font-size:1.15rem;color:var(--mut);margin:0 0 26px}
+dl{margin:0 auto;max-width:640px;text-align:left;background:var(--sf);border:1px solid var(--ln);border-left:6px solid var(--c2);border-radius:8px;padding:16px 20px;display:grid;grid-template-columns:max-content 1fr;gap:10px 22px}
+dt{color:var(--c2);font-weight:700}
+dd{margin:0}
+@media(max-width:520px){dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:10px}}
+.all{margin:24px 0 0;display:flex;flex-direction:column;align-items:center;gap:8px}
+.note{color:var(--mut);font-size:.92rem}
+section{padding:58px 0 6px}
+h2{display:flex;align-items:center;gap:12px;font-size:clamp(1.5rem,4.5vw,2.1rem);margin:0 0 22px;line-height:1.2;color:var(--x)}
+h2 svg{width:30px;height:30px;flex:none}
+.intro{display:grid;gap:28px;grid-template-columns:1fr}
+.intro img{width:100%;max-width:280px;height:auto;border-radius:10px;border:1px solid var(--ln)}
+.intro p,.txt p{margin:0 0 16px;max-width:68ch}
+@media(min-width:760px){.intro{grid-template-columns:280px 1fr;align-items:start}}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(290px,1fr))}
+.card{background:var(--sf);border:1px solid var(--ln);border-top:5px solid var(--x);border-radius:8px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.card h4{font-size:1rem;font-weight:600;margin:0;line-height:1.35}
+.card p{margin:0;color:var(--mut);font-size:.96rem;flex:1}
+.actions{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--x,var(--c1));color:#fff;font-weight:700;font-size:.9rem;text-decoration:none;padding:9px 15px;border-radius:8px;border:2px solid var(--x,var(--c1));cursor:pointer;font-family:inherit}
+.btn.ghost{background:transparent;color:var(--x,var(--c1))}
+.btn:hover{filter:brightness(1.12)}
+.all-btn{--x:var(--c1);font-size:1rem;padding:12px 22px}
+.res-wrap{overflow-x:auto;margin:0 0 26px}
+table{border-collapse:collapse;width:100%;background:var(--sf);border:1px solid var(--ln);border-top:5px solid var(--x);border-radius:8px}
+th,td{padding:11px 14px;border-bottom:1px solid var(--ln);text-align:left}
+th{color:var(--x);font-weight:700}
+tr:last-child td{border-bottom:0}
+figure{margin:0 auto 22px;max-width:620px;background:var(--sf);border:1px solid var(--ln);border-radius:8px;padding:12px}
+figure img{width:100%;height:auto;display:block;border-radius:4px}
+figcaption{margin-top:8px;color:var(--mut);font-size:.92rem}
+footer{padding:56px 0 40px;color:var(--mut);text-align:center;font-size:.92rem}
+dialog{width:min(960px,96vw);height:90vh;padding:0;border:1px solid var(--ln);border-radius:10px;background:var(--sf);color:var(--ink)}
+dialog[open]{display:flex;flex-direction:column}
+dialog::backdrop{background:rgba(11,42,61,.6)}
+.vh{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 16px;border-bottom:1px solid var(--ln)}
+.va{display:flex;gap:10px}
+#vf{flex:1;width:100%;border:0;background:#fff}
+.vn{margin:0;padding:8px 16px;font-size:.9rem;color:var(--mut)}
+.vn a{color:var(--c1)}
+</style></head><body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="sig" viewBox="0 0 24 24"><circle cx="12" cy="19.5" r="2" fill="currentColor"/><path d="M7.6 14.6a6.2 6.2 0 0 1 8.8 0M4.4 11.3a10.8 10.8 0 0 1 15.2 0M1.4 8a15 15 0 0 1 21.2 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol></svg>
+<div class="wrap">
+<nav aria-label="Secciones"><a href="#introduccion">Introducción</a><a href="#plan">Plan de estudio</a><a href="#material">Material</a><a href="#investigaciones">Investigaciones</a><a href="#laboratorios">Laboratorios</a><a href="#evaluacion">Evaluación</a><a href="#reflexion">Reflexión</a></nav>
+<header class="hero">
+<svg class="hero-ic" aria-hidden="true"><use href="#sig"/></svg>
+<p class="kick">Portafolio</p>
+<h1>Redes Informáticas III</h1>
+<p class="sub">Semestre II de 2026</p>
+<dl><dt>Estudiante</dt><dd>Delis González</dd><dt>Profesora</dt><dd>Elisleila González</dd><dt>Carrera</dt><dd>Licenciatura en Redes Informáticas</dd>
+<dt>Universidad</dt><dd>Universidad Tecnológica de Panamá, Centro Regional de Coclé</dd><dt>Fecha</dt><dd>2 de diciembre de 2026</dd></dl>
+<p class="all"><a class="btn all-btn" href="portafolio-completo.zip" download>Descargar portafolio completo (ZIP)</a><span class="note">Incluye la hoja de presentación, la introducción personal, la reflexión y todos los documentos, en carpetas.</span></p>
+</header>
+<section id="introduccion" style="--x:var(--c1)"><h2><svg aria-hidden="true"><use href="#sig"/></svg>Introducción</h2>
+<div class="intro"><img src="images/foto.jpg" alt="Delis González en la Jornada Industrial de la UTP Coclé" width="280" height="373">
+<div class="txt">
+<p>Mi nombre es <strong>Delis Jesús González Cruz</strong>, tengo <strong>24 años</strong> y estoy en tercer año de la Licenciatura en Redes Informáticas en la Universidad Tecnológica de Panamá. Entre mis pasatiempos favoritos están ver películas, jugar fútbol y nadar.</p>
+<p>Este semestre cursé <strong>Redes Informáticas III</strong> con la profesora Elisleila González. Estudié los fundamentos de la comunicación por radiofrecuencia, los tipos de redes inalámbricas, las técnicas de acceso múltiple y las redes WPAN, WLAN y mesh. Lo puse en práctica en investigaciones y laboratorios: un glosario de radiofrecuencia, dos investigaciones en grupo (redes de sensores, y movilidad y redes celulares), cálculos de señal y análisis del Wi-Fi del laboratorio, el diseño de una red WPAN en Packet Tracer y una conexión inalámbrica directa entre dos laptops.</p>
+<p>Aspiro a ser un profesional capacitado en redes informáticas, capaz de diseñar, implementar y administrar infraestructuras de comunicación eficientes y seguras, aplicando los estándares y protocolos adecuados.</p>
+</div></div></section>
+<section id="plan" style="--x:var(--c1)"><h2><svg aria-hidden="true"><use href="#sig"/></svg>Plan de estudio</h2><div class="grid"><article class="card" style="--x:var(--c1)"><h4>Programa analítico de Redes Informáticas III</h4><p>Programa analítico de la asignatura: 3 créditos, 2 horas teóricas y 3 de laboratorio por semana, con Redes Informáticas II como prerrequisito.</p><div class="actions"><button class="btn ghost" type="button" data-pdf="pdfs/Plan-de-estudio-Redes-Informaticas-III.pdf" data-title="Programa analítico de Redes Informáticas III">Vista previa</button><a class="btn" href="pdfs/Plan-de-estudio-Redes-Informaticas-III.pdf" download target="_blank" rel="noopener">Descargar PDF</a></div></article></div></section>
+<section id="material" style="--x:var(--c2)"><h2><svg aria-hidden="true"><use href="#sig"/></svg>Material de estudio</h2><div class="grid"><article class="card" style="--x:var(--c2)"><h4>Introducción a las redes inalámbricas</h4><p>Fundamentos de la comunicación por radiofrecuencia y evolución de los sistemas de radiocomunicación (11 páginas).</p><div class="actions"><button class="btn ghost" type="button" data-pdf="pdfs/Introduccion-a-las-Redes-Inalambricas.pdf" data-title="Introducción a las redes inalámbricas">Vista previa</button><a class="btn" href="pdfs/Introduccion-a-las-Redes-Inalambricas.pdf" download target="_blank" rel="noopener">Descargar PDF</a></div></article><article class="card" style="--x:var(--c2)"><h4>Técnicas de acceso múltiple, modulación y cobertura</h4><p>La interfaz de radio, las técnicas de acceso múltiple, la modulación y la cobertura (7 páginas).</p><div class="actions"><button class="btn ghost" type="button" data-pdf="pdfs/Tecnicas-de-Acceso-Multiple-Modulacion-y-Cobertura.pdf" data-title="Técnicas de acceso múltiple, modulación y cobertura">Vista previa</button><a class="btn" href="pdfs/Tecnicas-de-Acceso-Multiple-Modulacion-y-Cobertura.pdf" download target="_blank" rel="noopener">Descargar PDF</a></div></article><article class="card" style="--x:var(--c2)"><h4>Redes de área personal inalámbrica (WPAN)</h4><p>Redes de corto alcance para conectar dispositivos cercanos sin cables.</p><div class="actions"><button class="btn ghost" type="button" data-pdf="pdfs/Redes-de-Area-Personal-Inalambrica-WPAN.pdf" data-title="Redes de área personal inalámbrica (WPAN)">Vista previa</button><a class="btn" href="pdfs/Redes-de-Area-Personal-Inalambrica-WPAN.pdf" download target="_blank" rel="noopener">Descargar PDF</a></div></article><article class="card" style="--x:var(--c2)"><h4>Redes de área local inalámbricas (WLAN)</h4><p>Redes inalámbricas basadas en el estándar IEEE 802.11.</p><div class="actions"><button class="btn ghost" type="button" data-pdf="pdfs/Redes-de-Area-Local-Inalambricas-WLAN.pdf" data-title="Redes de área local inalámbricas (WLAN)">Vista previa</button><a class="btn" href="pdfs/Redes-de-Area-Local-Inalambricas-WLAN.pdf" download target="_blank" rel="noopener">Descargar PDF</a></div></article><article class="card" style="--x:var(--c2)"><h4>Qué es una red Mesh</h4><p>Redes WiFi Mesh o de malla para ampliar la señal.</p><div class="actions"><button class="btn ghost" type="button" data-pdf="pdfs/Que-es-una-Red-Mesh.pdf" data-title="Qué es una red Mesh">Vista previa</button><a class="btn" href="pdfs/Que-es-una-Red-Mesh.pdf" download target="_blank" rel="noopener">Descargar PDF</a></div></article></div></section>
+<section id="investigaciones" style="--x:var(--c3)"><h2><svg aria-hidden="true"><use href="#sig"/></svg>Investigaciones</h2><div class="grid"><article class="card" style="--x:var(--c3)"><h4>Investigación 1: glosario de radiofrecuencia</h4><p>Glosario de 20 conceptos básicos de la comunicación por radiofrecuencia, cada uno con definición y ejemplo práctico (19 de agosto de 2026).</p><div class="actions"><button class="btn ghost" type="button" data-pdf="pdfs/Investigacion-1-Glosario-de-Radiofrecuencia.pdf" data-title="Investigación 1: glosario de radiofrecuencia">Vista previa</button><a class="btn" href="pdfs/Investigacion-1-Glosario-de-Radiofrecuencia.pdf" download target="_blank" rel="noopener">Descargar PDF</a></div></article><article class="card" style="--x:var(--c3)"><h4>Investigación en grupo: redes de sensores</h4><p>Presentación de 15 diapositivas con Luis Quijada y Yilka Espinoza: nodos, consumo de energía, arquitectura, protocolo MAC y casos de uso.</p><div class="actions"><button class="btn ghost" type="button" data-pdf="pdfs/Investigacion-Redes-de-Sensores.pdf" data-title="Investigación en grupo: redes de sensores">Vista previa</button><a class="btn" href="pdfs/Investigacion-Redes-de-Sensores.pdf" download target="_blank" rel="noopener">Descargar PDF</a></div></article><article class="card" style="--x:var(--c3)"><h4>Investigación 2: movilidad en redes y redes celulares</h4><p>Informe en grupo de 13 páginas sobre la movilidad en las redes y una introducción a las redes celulares (11 de noviembre de 2026).</p><div class="actions"><button class="btn ghost" type="button" data-pdf="pdfs/Investigacion-2-Movilidad-y-Redes-Celulares.pdf" data-title="Investigación 2: movilidad en redes y redes celulares">Vista previa</button><a class="btn" href="pdfs/Investigacion-2-Movilidad-y-Redes-Celulares.pdf" download target="_blank" rel="noopener">Descargar PDF</a></div></article><article class="card" style="--x:var(--c3)"><h4>Investigación 2: presentación</h4><p>Presentación en grupo de 16 diapositivas sobre movilidad en redes y redes celulares.</p><div class="actions"><button class="btn ghost" type="button" data-pdf="pdfs/Investigacion-2-Presentacion-Movilidad-y-Redes-Celulares.pdf" data-title="Investigación 2: presentación">Vista previa</button><a class="btn" href="pdfs/Investigacion-2-Presentacion-Movilidad-y-Redes-Celulares.pdf" download target="_blank" rel="noopener">Descargar PDF</a></div></article></div></section>
+<section id="laboratorios" style="--x:var(--c4)"><h2><svg aria-hidden="true"><use href="#sig"/></svg>Laboratorios</h2><div class="grid"><article class="card" style="--x:var(--c4)"><h4>Laboratorio 1: tipos de redes inalámbricas</h4><p>Comparación de redes celulares, satelitales, de microondas, infrarrojas, láser y de radio, con un caso práctico de enlace entre dos edificios (25 de agosto de 2026).</p><div class="actions"><button class="btn ghost" type="button" data-pdf="pdfs/Laboratorio-1-Tipos-de-Redes-Inalambricas.pdf" data-title="Laboratorio 1: tipos de redes inalámbricas">Vista previa</button><a class="btn" href="pdfs/Laboratorio-1-Tipos-de-Redes-Inalambricas.pdf" download target="_blank" rel="noopener">Descargar PDF</a></div></article><article class="card" style="--x:var(--c4)"><h4>Laboratorio 2: fundamentos de radiofrecuencia</h4><p>Cálculo de longitud de onda, ancho de banda, potencia en dBm y pérdida en espacio libre, y análisis de las redes Wi-Fi del laboratorio.</p><div class="actions"><button class="btn ghost" type="button" data-pdf="pdfs/Laboratorio-2-Fundamentos-de-Radiofrecuencia.pdf" data-title="Laboratorio 2: fundamentos de radiofrecuencia">Vista previa</button><a class="btn" href="pdfs/Laboratorio-2-Fundamentos-de-Radiofrecuencia.pdf" download target="_blank" rel="noopener">Descargar PDF</a></div></article><article class="card" style="--x:var(--c4)"><h4>Laboratorio 4: diseño de una red WPAN</h4><p>Red de área personal con dispositivos Bluetooth en Cisco Packet Tracer (30 de septiembre de 2026).</p><div class="actions"><button class="btn ghost" type="button" data-pdf="pdfs/Laboratorio-4-Diseno-de-una-Red-WPAN.pdf" data-title="Laboratorio 4: diseño de una red WPAN">Vista previa</button><a class="btn" href="pdfs/Laboratorio-4-Diseno-de-una-Red-WPAN.pdf" download target="_blank" rel="noopener">Descargar PDF</a></div></article><article class="card" style="--x:var(--c4)"><h4>Laboratorio 4: archivo de Packet Tracer</h4><p>Archivo .pkt del laboratorio para abrirlo en Cisco Packet Tracer. No tiene vista previa.</p><div class="actions"><a class="btn" href="pdfs/Laboratorio-4-Packet-Tracer.pkt" download target="_blank" rel="noopener">Descargar archivo</a></div></article><article class="card" style="--x:var(--c4)"><h4>Enlace de la presentación en grupo</h4><p>Documento con el enlace a la presentación hecha con Cesar Sandoval y Arnold Saldaña.</p><div class="actions"><button class="btn ghost" type="button" data-pdf="pdfs/Enlace-de-la-Presentacion-en-Grupo.pdf" data-title="Enlace de la presentación en grupo">Vista previa</button><a class="btn" href="pdfs/Enlace-de-la-Presentacion-en-Grupo.pdf" download target="_blank" rel="noopener">Descargar PDF</a></div></article><article class="card" style="--x:var(--c4)"><h4>Laboratorio 6: red ad hoc</h4><p>Conexión inalámbrica directa entre dos laptops con Wi-Fi Direct, pruebas con ping y medición del alcance, hecho con Maylis Alonso (21 de octubre de 2026).</p><div class="actions"><button class="btn ghost" type="button" data-pdf="pdfs/Laboratorio-6-Red-Ad-Hoc.pdf" data-title="Laboratorio 6: red ad hoc">Vista previa</button><a class="btn" href="pdfs/Laboratorio-6-Red-Ad-Hoc.pdf" download target="_blank" rel="noopener">Descargar PDF</a></div></article></div></section>
+<section id="evaluacion" style="--x:var(--c5)"><h2><svg aria-hidden="true"><use href="#sig"/></svg>Evaluación</h2>
+<div class="res-wrap"><table><thead><tr><th scope="col">Evaluación</th><th scope="col">Tipo</th><th scope="col">Resultado</th></tr></thead>
+<tbody><tr><td>Parcial 1</td><td>Parcial</td><td><strong>85,00 de 100,00</strong> (34,00 de 40,00 puntos)</td></tr></tbody></table></div>
+<figure><a href="images/parcial-1.png" target="_blank" rel="noopener"><img src="images/parcial-1.png" alt="Captura de la calificación del Parcial 1"></a><figcaption>Calificación del Parcial 1 en la plataforma del curso.</figcaption></figure></section>
+<section id="reflexion" style="--x:var(--c3)"><h2><svg aria-hidden="true"><use href="#sig"/></svg>Reflexión personal</h2><div class="txt">
+<p>Redes Informáticas III me permitió entender cómo funciona una red inalámbrica, desde la señal de radio hasta la red que conecta a los dispositivos.</p>
+<p>Aprendí a calcular e interpretar valores de una señal, como la longitud de onda, el ancho de banda, la potencia en dBm y la pérdida en espacio libre, y a comparar los distintos tipos de redes inalámbricas para elegir la más adecuada en cada caso, como un enlace de microondas entre dos edificios. También vi las diferencias entre las redes personales (WPAN), las locales (WLAN) y las mesh.</p>
+<p>Los laboratorios fueron la parte más práctica: analicé las redes Wi-Fi del laboratorio y el uso de sus canales, diseñé una red WPAN con Bluetooth en Cisco Packet Tracer y, en el laboratorio de la red ad hoc, comprobé que las laptops no admitían el modo ad hoc clásico y lo resolví con Wi-Fi Direct, midiendo hasta qué distancia se mantenía la comunicación.</p>
+<p>Todo esto se conecta con mi carrera: diseñar y administrar redes exige entender el medio por el que viaja la información. Me llevo de este curso una base para seguir practicando con redes inalámbricas.</p>
+</div></section>
+<footer>Delis González, Redes Informáticas III, Universidad Tecnológica de Panamá, Centro Regional de Coclé.</footer>
+</div>
+<dialog id="vp" aria-labelledby="vt">
+<div class="vh"><strong id="vt" class="mono"></strong><div class="va"><a id="vd" class="btn" href="#" download target="_blank" rel="noopener">Descargar PDF</a><button id="vc" class="btn ghost" type="button">Cerrar</button></div></div>
+<iframe id="vf" title="Vista previa del documento"></iframe>
+<p class="vn">Si la vista previa no aparece en tu dispositivo, usa <a id="vo" href="#" target="_blank" rel="noopener">abrir en otra pestaña</a>.</p>
+</dialog>
+<script>
+(function () {
+  var d = document.getElementById('vp'), f = document.getElementById('vf'), t = document.getElementById('vt'),
+      dl = document.getElementById('vd'), op = document.getElementById('vo');
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-pdf]');
+    if (b) {
+      var u = b.getAttribute('data-pdf');
+      t.textContent = b.getAttribute('data-title');
+      f.src = u; dl.href = u; op.href = u;
+      d.showModal();
+      return;
+    }
+    if (e.target.id === 'vc' || e.target === d) { d.close(); }
+  });
+  d.addEventListener('close', function () { f.removeAttribute('src'); });
+})();
+</script>
+</body></html>
